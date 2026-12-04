@@ -1,79 +1,79 @@
 
-<h1 align="center">Hi, I'm Bhavadharani 👋</h1>
+<div align="center">
 
-<h3 align="center">
-  Computer Science Engineering Student | Aspiring Software Engineer
-</h3>
+<br/>
 
-<p align="center">
-  Exploring Software Development, Artificial Intelligence
-  and Machine Learning through continuous learning and projects.
-</p>
+# BHAVADHARANI.
 
----
+### TECHNOLOGY &nbsp; / &nbsp; CREATIVITY &nbsp; / &nbsp; INNOVATION
 
-### About Me
+<br/>
 
-- 🎓 Computer Science Engineering student.
-- 💻 Interested in Software Engineering and AI/ML.
-- 🌱 Currently exploring Deep Learning, Java and Python.
-- ⚛️ Interested in building web applications using React.
-- 🔍 Learning by building projects and solving coding problems.
-- 🎯 Working towards becoming a skilled Software Engineer.
+**Exploring possibilities. Building the future.**
 
----
+<br/>
 
-### Technical Skills
+[ ABOUT ]( #about-me ) &nbsp; / &nbsp;
+[ INTERESTS ]( #areas-of-interest ) &nbsp; / &nbsp;
+[ CONNECT ]( #connect )
 
-**Programming Languages**
-- Java
-- Python
-- JavaScript
+<br/>
 
-**Web Development**
-- HTML
-- CSS
-- React.js
-
-**Tools**
-- Git
-- GitHub
-- VS Code
-- Figma
-- Canva
-
-**Currently Exploring**
-- Artificial Intelligence
-- Machine Learning
-- Deep Learning
-- Data Structures and Algorithms
+</div>
 
 ---
 
-### Projects
+<br/>
 
-- **CineVerse** – Movie booking web application.
-- **Employee Management System** – Python-based management application.
-- **QR Code Generator** – React-based QR code generation project.
+<h1 align="center">THINK BEYOND.</h1>
+<h1 align="center">CREATE WITH PURPOSE.</h1>
+
+<br/>
+
+## ABOUT ME
+
+I am driven by curiosity, creativity and a passion for technology.
+
+Interested in exploring ideas, understanding how things work, and creating meaningful digital experiences.
+
+I believe in continuous learning, thoughtful experimentation and turning curiosity into capability.
+
+<br/>
+
+## AREAS OF INTEREST
+
+<div align="center">
+
+SOFTWARE ENGINEERING
+
+ARTIFICIAL INTELLIGENCE
+
+EMERGING TECHNOLOGIES
+
+DIGITAL INNOVATION
+
+</div>
+
+<br/>
+
+## MY PHILOSOPHY
+
+<div align="center">
+
+### LEARN. EXPLORE. CREATE. EVOLVE.
+
+*Every idea begins with curiosity.*
+
+</div>
+
+<br/>
 
 ---
 
-### Current Focus
+<div align="center">
 
-- Strengthening Java programming fundamentals.
-- Practising Data Structures and Algorithms.
-- Exploring AI and Machine Learning.
-- Building practical software projects.
-- Improving my development workflow using Git and GitHub.
+**BHAVADHARANI.**
 
----
+*An ongoing journey of ideas and innovation.*
 
-### My Philosophy
-
-> Learn continuously. Build consistently. Improve every day.
-
----
-
-<p align="center">
-  Thanks for visiting my profile!
-</p>
+</div>
